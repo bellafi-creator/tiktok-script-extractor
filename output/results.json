@@ -28,7 +28,7 @@
     "error_message": "Url parsing is failed! Please check url.",
     "video_type": "",
     "video_structure": "",
-    "extracted_at": "2026-11-27T07:03:35.831073",
+    "extracted_at": "2026-11-27T07:12:03.374251",
     "row": 3
   },
   {
@@ -108,7 +108,7 @@
     "error_message": "Url parsing is failed! Please check url.",
     "video_type": "",
     "video_structure": "",
-    "extracted_at": "2026-11-27T07:04:16.788431",
+    "extracted_at": "2026-11-27T07:12:43.436706",
     "row": 8
   },
   {
@@ -256,15 +256,15 @@
     "url": "https://tiktok.com/@no_ou7/video/7708404606321118477",
     "author": "@no_ou7",
     "description": "",
-    "original_text": "[提取失败] Url parsing is failed! Please check url.",
+    "original_text": "[提取失败] yt-dlp failed: ERROR: [TikTok] 7708404606321118477",
     "translated_text": "",
     "language": "",
     "duration": "",
     "status": "error",
-    "error_message": "Url parsing is failed! Please check url.",
+    "error_message": "yt-dlp failed: ERROR: [TikTok] 7708404606321118477: This post may not be comfortable for some audiences. Log in for access. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies",
     "video_type": "",
     "video_structure": "",
-    "extracted_at": "2026-11-27T07:04:36.110813",
+    "extracted_at": "2026-11-27T07:13:29.169705",
     "row": 18
   },
   {
@@ -452,7 +452,7 @@
     "error_message": "Url parsing is failed! Please check url.",
     "video_type": "",
     "video_structure": "",
-    "extracted_at": "2026-11-27T07:02:12.432569",
+    "extracted_at": "2026-11-27T07:13:44.579268",
     "row": 30
   },
   {
