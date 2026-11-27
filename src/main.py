@@ -40,10 +40,11 @@ MAX_VIDEOS_PER_RUN = 15  # Limit per run to avoid GitHub timeout
 
 
 def send_feishu_notification(summary):
-    """Send a notification to Feishu bot webhook after each run."""
+    """Send a notification after each run.
+
+    统一由应用机器人发到群B（oc_4267...），失败回退旧 webhook。
+    """
     webhook = os.environ.get("FEISHU_BOT_WEBHOOK", "")
-    if not webhook:
-        return
 
     # Beijing time (UTC+8)
     now_bj = datetime.now(timezone(timedelta(hours=8)))
@@ -67,17 +68,10 @@ def send_feishu_notification(summary):
         lines.append("失败行会在下次运行时自动重试")
 
     text = "\n".join(lines)
-    payload = json.dumps({"msg_type": "text", "content": {"text": text}}).encode("utf-8")
-
     try:
-        req = urllib.request.Request(
-            webhook,
-            data=payload,
-            headers={"Content-Type": "application/json"},
-            method="POST",
-        )
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            print(f"  Feishu notification sent: {resp.status}")
+        from feishu_notify import notify as _notify
+        ok = _notify(text, webhook=webhook or None, log=print)
+        print(f"  Feishu notification {'sent' if ok else 'failed'}")
     except Exception as e:
         print(f"  Feishu notification failed: {e}")
 
