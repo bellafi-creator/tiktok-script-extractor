@@ -454,7 +454,7 @@
     "error_message": "yt-dlp failed: ERROR: [TikTok] 7709887429401939230: Video not available, status code 10240; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
     "video_type": "",
     "video_structure": "",
-    "extracted_at": "2026-12-03T22:31:13.232716",
+    "extracted_at": "2026-12-03T23:24:51.385784",
     "row": 11
   },
   {
