@@ -446,15 +446,15 @@
     "url": "https://tiktok.com/@no_ou7/video/7709887429401939230",
     "author": "@no_ou7",
     "description": "",
-    "original_text": "[提取失败] yt-dlp failed: ERROR: [TikTok] 7709887429401939230",
+    "original_text": "[提取失败] Url parsing is failed! Please check url.",
     "translated_text": "",
     "language": "",
     "duration": "",
     "status": "error",
-    "error_message": "yt-dlp failed: ERROR: [TikTok] 7709887429401939230: Video not available, status code 10240; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
+    "error_message": "Url parsing is failed! Please check url.",
     "video_type": "",
     "video_structure": "",
-    "extracted_at": "2026-12-03T23:24:51.385784",
+    "extracted_at": "2026-12-03T23:31:28.990856",
     "row": 11
   },
   {
