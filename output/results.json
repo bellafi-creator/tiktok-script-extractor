@@ -1728,7 +1728,7 @@
     "error_message": "Url parsing is failed! Please check url.",
     "video_type": "",
     "video_structure": "",
-    "extracted_at": "2026-12-10T05:01:21.626515",
+    "extracted_at": "2026-12-10T05:31:26.340840",
     "row": 6
   },
   {
@@ -1744,7 +1744,7 @@
     "error_message": "Url parsing is failed! Please check url.",
     "video_type": "",
     "video_structure": "",
-    "extracted_at": "2026-12-10T05:01:32.841578",
+    "extracted_at": "2026-12-10T05:31:37.388912",
     "row": 7
   },
   {
@@ -1808,7 +1808,7 @@
     "error_message": "Url parsing is failed! Please check url.",
     "video_type": "",
     "video_structure": "",
-    "extracted_at": "2026-12-10T05:01:44.099125",
+    "extracted_at": "2026-12-10T05:31:48.154994",
     "row": 11
   },
   {
@@ -1824,7 +1824,7 @@
     "error_message": "Url parsing is failed! Please check url.",
     "video_type": "",
     "video_structure": "",
-    "extracted_at": "2026-12-10T05:01:54.971764",
+    "extracted_at": "2026-12-10T05:31:59.301370",
     "row": 12
   },
   {
@@ -1840,7 +1840,7 @@
     "error_message": "Url parsing is failed! Please check url.",
     "video_type": "",
     "video_structure": "",
-    "extracted_at": "2026-12-10T05:02:05.946185",
+    "extracted_at": "2026-12-10T05:32:10.425339",
     "row": 13
   },
   {
@@ -1888,7 +1888,7 @@
     "error_message": "Url parsing is failed! Please check url.",
     "video_type": "",
     "video_structure": "",
-    "extracted_at": "2026-12-10T05:02:17.031027",
+    "extracted_at": "2026-12-10T05:32:21.233885",
     "row": 16
   }
 ]
